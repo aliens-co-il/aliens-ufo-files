@@ -2,7 +2,7 @@
 
 Every record the US Department of War has released on [war.gov/ufo](https://www.war.gov/ufo/): documents, photographs, videos and audio about unidentified anomalous phenomena (UAP), as one table. Each record has its agency, incident date and place, release date, page count, redaction status, the official file, an archived copy, and a plain-English summary and story page from [ALIENS magazine](https://aliens.co.il/en).
 
-**Version `release-08-20261120`**: 522 records from 8 releases (8 May 2026 to 20 Nov 2026), 522 with an English summary. Built 20 Nov 2026.
+**Version `release-09-20261211`**: 603 records from 9 releases (8 May 2026 to 11 Dec 2026), 581 with an English summary. Built 11 Dec 2026.
 
 Home page: https://aliens.co.il/en/open-data · Licence: CC BY 4.0 · Publisher: ALIENS magazine (aliens.co.il) · Editor: Dan Ilan
 
@@ -53,20 +53,23 @@ Search the full text of every file at https://aliens.co.il/en/official/search, o
 | 6 | 18 Sep 2026 | 75 | 67 (89%) |
 | 7 | 23 Oct 2026 | 28 | 8 (29%) |
 | 8 | 20 Nov 2026 | 43 | 3 (7%) |
-| | **All** | **522** | **283 (54%)** |
+| 9 | 11 Dec 2026 | 81 | 19 (23%) |
+| | **All** | **603** | **302 (50%)** |
 
 ### Per agency
 
 | Agency | Records | Redacted |
 |---|---|---|
-| Department of War | 320 | 212 (66%) |
+| Department of War | 387 | 220 (57%) |
 | FBI | 105 | 54 (51%) |
 | NASA | 40 | 1 (3%) |
 | CIA | 29 | 3 (10%) |
+| Federal Aviation Administration | 12 | 11 (92%) |
 | Department of State | 9 | 0 (0%) |
 | Local Law Enforcement | 8 | 7 (88%) |
 | Department of Energy | 5 | 4 (80%) |
 | Executive Office of the President | 2 | 0 (0%) |
+| National Archives and Records Administration | 2 | 0 (0%) |
 | U.S. Government | 2 | 1 (50%) |
 | Intelligence Community Agency | 1 | 1 (100%) |
 | Office of the Director of National Intelligence | 1 | 0 (0%) |
@@ -75,10 +78,10 @@ Search the full text of every file at https://aliens.co.il/en/official/search, o
 
 | Type | Records |
 |---|---|
-| document | 339 |
+| document | 417 |
 | video | 137 |
 | photograph | 30 |
-| audio | 16 |
+| audio | 19 |
 
 ## Method
 
@@ -92,7 +95,7 @@ Search the full text of every file at https://aliens.co.il/en/official/search, o
 ## How to cite
 
 ```
-ALIENS magazine (aliens.co.il); Ilan, Dan (ed.). (2026). The US Government UFO Files (war.gov/ufo), analyzed (Version release-08-20261120) [Data set]. https://doi.org/10.5281/zenodo.23811343
+ALIENS magazine (aliens.co.il); Ilan, Dan (ed.). (2026). The US Government UFO Files (war.gov/ufo), analyzed (Version release-09-20261211) [Data set]. https://doi.org/10.5281/zenodo.23811343
 ```
 
 Short credit: *Data: ALIENS magazine (aliens.co.il), CC BY 4.0. Records: US Department of War, war.gov/ufo.*
@@ -668,3 +671,89 @@ Each record's page on aliens.co.il (English where it exists, otherwise Hebrew), 
 | [DOW-UAP-PR166](https://aliens.co.il/en/official/dow-uap-pr166-unresolved-uap-report-middle-east-2020) | DOW-UAP-PR166, Unresolved UAP Report, Middle East, 2020 | Department of War | video |
 | [DOW-UAP-PR168](https://aliens.co.il/en/official/dow-uap-pr168-unresolved-uap-report-middle-east-2026) | DOW-UAP-PR168, Unresolved UAP Report, Middle East, 2026 | Department of War | video |
 | [DOW-UAP-PR169](https://aliens.co.il/en/official/dow-uap-pr169-unresolved-uap-report-middle-east-2023) | DOW-UAP-PR169, Unresolved UAP Report, Middle East, 2023 | Department of War | video |
+
+### Release 9: 11 Dec 2026 (81 records)
+
+| Record | Title | Agency | Type |
+|---|---|---|---|
+| [DOW-UAP-D215](https://aliens.co.il/en/official/dow-uap-d215-air-intelligence-information-report-washington-d-c-1952) | DOW-UAP-D215, Air Intelligence Information Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D218](https://aliens.co.il/en/official/dow-uap-d218-air-intelligence-information-report-maryland-1952) | DOW-UAP-D218, Air Intelligence Information Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D226](https://aliens.co.il/en/official/dow-uap-d226-air-intelligence-information-report-virginia-1952) | DOW-UAP-D226, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D233](https://aliens.co.il/en/official/dow-uap-d233-excerpt-from-usaf-ufo-report-virginia-1952) | DOW-UAP-D233, Excerpt from USAF UFO Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D245](https://aliens.co.il/en/official/dow-uap-d245-flying-object-report-maryland-1952) | DOW-UAP-D245, Flying Object Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D250](https://aliens.co.il/en/official/dow-uap-d250-project-blue-book-case-file-virginia-1952) | DOW-UAP-D250, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D251](https://aliens.co.il/en/official/dow-uap-d251-project-blue-book-case-file-virginia-1952) | DOW-UAP-D251, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D258](https://aliens.co.il/en/official/dow-uap-d258-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D258, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D261](https://aliens.co.il/en/official/dow-uap-d261-project-blue-book-case-file-virginia-1952) | DOW-UAP-D261, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D276](https://aliens.co.il/en/official/dow-uap-d276-smoke-object-aaro-memorandum-for-record-2026) | DOW-UAP-D276, Smoke Object AARO Memorandum for Record, 2026 | Department of War | document |
+| [DOW-UAP-PR171](https://aliens.co.il/en/official/dow-uap-pr171-general-samford-press-conference-part-1-washington-d-c-1952) | DOW-UAP-PR171, General Samford Press Conference, Part 1, Washington, D.C., 1952 | Department of War | audio |
+| [DOW-UAP-PR172](https://aliens.co.il/en/official/dow-uap-pr172-general-samford-press-conference-part-2-washington-d-c-1952) | DOW-UAP-PR172, General Samford Press Conference, Part 2, Washington, D.C., 1952 | Department of War | audio |
+| [DOW-UAP-PR173](https://aliens.co.il/en/official/dow-uap-pr173-general-samford-press-conference-part-3-washington-d-c-1952) | DOW-UAP-PR173, General Samford Press Conference, Part 3, Washington, D.C., 1952 | Department of War | audio |
+| [DOW-UAP-D214](https://aliens.co.il/en/official/dow-uap-d214-u-s-air-force-flying-discs-file-1952) | DOW-UAP-D214, U.S. Air Force Flying Discs File, 1952 | Department of War | document |
+| [DOW-UAP-D216](https://aliens.co.il/en/official/dow-uap-d216-air-intelligence-information-report-washington-d-c-1952) | DOW-UAP-D216, Air Intelligence Information Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D217](https://aliens.co.il/en/official/dow-uap-d217-air-intelligence-information-report-washington-d-c-1952) | DOW-UAP-D217, Air Intelligence Information Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D219](https://aliens.co.il/en/official/dow-uap-d219-air-intelligence-information-report-virginia-1952) | DOW-UAP-D219, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D220](https://aliens.co.il/en/official/dow-uap-d220-air-intelligence-information-report-maryland-1952) | DOW-UAP-D220, Air Intelligence Information Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D221](https://aliens.co.il/en/official/dow-uap-d221-air-intelligence-information-report-virginia-1952) | DOW-UAP-D221, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D222](https://aliens.co.il/en/official/dow-uap-d222-air-intelligence-information-report-virginia-1952) | DOW-UAP-D222, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D223](https://aliens.co.il/en/official/dow-uap-d223-air-intelligence-information-report-washington-d-c-1952) | DOW-UAP-D223, Air Intelligence Information Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D224](https://aliens.co.il/en/official/dow-uap-d224-air-intelligence-information-report-virginia-1952) | DOW-UAP-D224, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D225](https://aliens.co.il/en/official/dow-uap-d225-air-intelligence-information-report-washington-d-c-1952) | DOW-UAP-D225, Air Intelligence Information Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D227](https://aliens.co.il/en/official/dow-uap-d227-air-intelligence-information-report-virginia-1952) | DOW-UAP-D227, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D228](https://aliens.co.il/en/official/dow-uap-d228-air-intelligence-information-report-virginia-1952) | DOW-UAP-D228, Air Intelligence Information Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D229](https://aliens.co.il/en/official/dow-uap-d229-flying-object-report-virginia-1952) | DOW-UAP-D229, Flying Object Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D230](https://aliens.co.il/en/official/dow-uap-d230-flying-object-report-washington-d-c-1952) | DOW-UAP-D230, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D231](https://aliens.co.il/en/official/dow-uap-d231-flying-object-report-washington-d-c-1952) | DOW-UAP-D231, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D232](https://aliens.co.il/en/official/dow-uap-d232-flying-object-report-washington-d-c-1952) | DOW-UAP-D232, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D234](https://aliens.co.il/en/official/dow-uap-d234-flying-object-report-washington-d-c-1952) | DOW-UAP-D234, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D235](https://aliens.co.il/en/official/dow-uap-d235-flying-object-report-virginia-and-west-virginia-1952) | DOW-UAP-D235, Flying Object Report, Virginia and West Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D236](https://aliens.co.il/en/official/dow-uap-d236-flying-object-report-virginia-1952) | DOW-UAP-D236, Flying Object Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D237](https://aliens.co.il/en/official/dow-uap-d237-flying-object-report-washington-d-c-1952) | DOW-UAP-D237, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D238](https://aliens.co.il/en/official/dow-uap-d238-flash-cirvis-evaluation-1952) | DOW-UAP-D238, Flash CIRVIS Evaluation, 1952 | Department of War | document |
+| [DOW-UAP-D239](https://aliens.co.il/en/official/dow-uap-d239-flying-object-report-washington-d-c-1952) | DOW-UAP-D239, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D240](https://aliens.co.il/en/official/dow-uap-d240-flying-object-report-maryland-1952) | DOW-UAP-D240, Flying Object Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D241](https://aliens.co.il/en/official/dow-uap-d241-flying-object-report-maryland-1952) | DOW-UAP-D241, Flying Object Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D242](https://aliens.co.il/en/official/dow-uap-d242-flying-object-report-virginia-1952) | DOW-UAP-D242, Flying Object Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D243](https://aliens.co.il/en/official/dow-uap-d243-flying-object-report-maryland-1952) | DOW-UAP-D243, Flying Object Report, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D244](https://aliens.co.il/en/official/dow-uap-d244-flying-object-report-virginia-1952) | DOW-UAP-D244, Flying Object Report, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D246](https://aliens.co.il/en/official/dow-uap-d246-flying-object-report-washington-d-c-1952) | DOW-UAP-D246, Flying Object Report, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D247](https://aliens.co.il/en/official/dow-uap-d247-project-blue-book-case-file-virginia-1952) | DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D248](https://aliens.co.il/en/official/dow-uap-d248-project-blue-book-case-file-maryland-1952) | DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952 | Department of War | document |
+| [DOW-UAP-D249](https://aliens.co.il/en/official/dow-uap-d249-project-blue-book-case-file-maryland-1952) | DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952 | Department of War | document |
+| DOW-UAP-D252 | DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D253](https://aliens.co.il/en/official/dow-uap-d253-project-blue-book-case-file-virginia-1952) | DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D254](https://aliens.co.il/en/official/dow-uap-d254-project-blue-book-case-file-virginia-1952) | DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D255](https://aliens.co.il/en/official/dow-uap-d255-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D256](https://aliens.co.il/en/official/dow-uap-d256-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D256, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D257](https://aliens.co.il/en/official/dow-uap-d257-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D257, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D259](https://aliens.co.il/en/official/dow-uap-d259-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D259, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D260](https://aliens.co.il/en/official/dow-uap-d260-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D260, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D262](https://aliens.co.il/en/official/dow-uap-d262-project-blue-book-case-file-virginia-1952) | DOW-UAP-D262, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D263](https://aliens.co.il/en/official/dow-uap-d263-project-blue-book-case-file-virginia-1952) | DOW-UAP-D263, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
+| [DOW-UAP-D264](https://aliens.co.il/en/official/dow-uap-d264-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D264, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D265](https://aliens.co.il/en/official/dow-uap-d265-project-blue-book-july-1952-file-folder-1-washington-d-c-1952) | DOW-UAP-D265, Project Blue Book July 1952 File, Folder 1, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D266](https://aliens.co.il/en/official/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952) | DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D267](https://aliens.co.il/en/official/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952) | DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D268](https://aliens.co.il/en/official/dow-uap-d268-u-s-navy-aviation-hazard-report-atlantic-ocean-2013) | DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
+| DOW-UAP-D269 | DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
+| [DOW-UAP-D270](https://aliens.co.il/en/official/dow-uap-d270-u-s-navy-aviation-hazard-report-atlantic-ocean-2014) | DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| DOW-UAP-D271 | DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
+| DOW-UAP-D272 | DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| DOW-UAP-D273 | DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| DOW-UAP-D274 | DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019 | Department of War | document |
+| DOW-UAP-D275 | DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| DOW-UAP-D277 | DOW-UAP-D277- Flying Saucers March 1948 to July 1952 | Department of War | document |
+| FAA-UAP-D001 | FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015 | Federal Aviation Administration | document |
+| FAA-UAP-D002 | FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| FAA-UAP-D003 | FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| FAA-UAP-D004 | FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| FAA-UAP-D005 | FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020 | Federal Aviation Administration | document |
+| FAA-UAP-D006 | FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022 | Federal Aviation Administration | document |
+| FAA-UAP-D007 | FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023 | Federal Aviation Administration | document |
+| FAA-UAP-D008 | FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023 | Federal Aviation Administration | document |
+| FAA-UAP-D009 | FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023 | Federal Aviation Administration | document |
+| FAA-UAP-D010 | FAA-UAP-D010, SkyWatch Incident Report, California, 2023 | Federal Aviation Administration | document |
+| FAA-UAP-D011 | FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024 | Federal Aviation Administration | document |
+| FAA-UAP-D012 | FAA-UAP-D012, SkyWatch Incident Report, California, 2024 | Federal Aviation Administration | document |
+| NARA-UAP-D001 | NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006 | National Archives and Records Administration | document |
+| NARA-UAP-D002 | NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004 | National Archives and Records Administration | document |
