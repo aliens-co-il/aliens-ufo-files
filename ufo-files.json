@@ -5,9 +5,9 @@
  "source": "https://www.war.gov/ufo/",
  "publisher": "ALIENS magazine, https://aliens.co.il/en",
  "attribution": "Data: ALIENS magazine (aliens.co.il), CC BY 4.0. Records: US Department of War, war.gov/ufo.",
- "version": "release-09-20261211",
+ "version": "release-09-20261211-r2",
  "homepage": "https://aliens.co.il/en/open-data",
- "updated": "2026-12-11T00:00:00Z",
+ "updated": "2026-12-19T00:00:00Z",
  "count": 603,
  "records": [
   {
@@ -9078,9 +9078,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D252-Project_Blue_Book_Case_File_Washington_ DC-1952.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D252-Project_Blue_Book_Case_File_Washington_ DC-1952.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A document in the Project Blue Book files describes a report from August 1, 1952, about an orange-red sphere that appeared larger than the full moon to a woman watching from her Washington apartment, on a night when no moon was visible. The document does not identify what was seen, and the questionnaire sent to the woman is too illegible to determine how she answered.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d252-project-blue-book-case-file-washington-d-c-1952",
+   "story_he": "https://aliens.co.il/official/dow-uap-d252-project-blue-book-case-file-washington-d-c-1952"
   },
   {
    "id": "DOW-UAP-D253",
@@ -9318,9 +9318,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D269-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D269-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "In 2013, a Navy F/A-18E pilot spotted a small white object over the Atlantic Ocean. It appeared on his radar but not at the control center, and he came within about 1.3 kilometers of it. The partially released document does not identify the object and says an unknown party had not notified the control center of any unmanned aircraft operating in the area.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d269-u-s-navy-aviation-hazard-report-atlantic-ocean-2013",
+   "story_he": "https://aliens.co.il/official/dow-uap-d269-u-s-navy-aviation-hazard-report-atlantic-ocean-2013"
   },
   {
    "id": "DOW-UAP-D270",
@@ -9350,9 +9350,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D271-US-Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D271-US-Navy_Aviation_Hazard_Report_Atlantic_Ocean-2013.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "The 2013 report appears in a U.S. Navy fighter squadron’s safety report. Follow-up checks found no explanation for the encounter.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d271-u-s-navy-aviation-hazard-report-atlantic-ocean-2013",
+   "story_he": "https://aliens.co.il/official/dow-uap-d271-u-s-navy-aviation-hazard-report-atlantic-ocean-2013"
   },
   {
    "id": "DOW-UAP-D272",
@@ -9366,9 +9366,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272- US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D272- US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An internal Navy report says the object neither transmitted nor responded to controllers. It remained classified as a medium-risk unknown.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d272-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+   "story_he": "https://aliens.co.il/official/dow-uap-d272-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
   },
   {
    "id": "DOW-UAP-D273",
@@ -9382,9 +9382,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D273-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A Navy fighter pilot reported that a suitcase-sized silver object passed about 300 meters from his aircraft over the Atlantic in 2014. Neither the other pilot nor air traffic control detected it on radar. The report attributes the lapse to an unidentified party that had failed to coordinate its flight.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+   "story_he": "https://aliens.co.il/official/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
   },
   {
    "id": "DOW-UAP-D274",
@@ -9398,9 +9398,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D274-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2019.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D274-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2019.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A hazard report from VX-23 describes an object that EA-18G pilots saw over the Atlantic on February 13, 2019, and classifies it as an unreported weather balloon. According to the report, neither of the two control agencies in the area knew about any balloon activity, and no identified party reported the launch.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d274-u-s-navy-aviation-hazard-report-atlantic-ocean-2019",
+   "story_he": "https://aliens.co.il/official/dow-uap-d274-u-s-navy-aviation-hazard-report-atlantic-ocean-2019"
   },
   {
    "id": "DOW-UAP-D275",
@@ -9414,9 +9414,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D275-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D275-US_Navy_Aviation_Hazard_Report_Atlantic_Ocean-2014.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A Navy report classifies an F/A-18F’s encounter with a balloon-like object in Warning Area 72 over the Atlantic in 2014 as a “critical risk.” The commander noted that it was the third incident in five days, but the report neither identifies the object nor explains it.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014",
+   "story_he": "https://aliens.co.il/official/dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014"
   },
   {
    "id": "DOW-UAP-D277",
@@ -9430,9 +9430,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D277-Flying_Sacuers_March_1948_to_July_1952.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/DOW-UAP-D277-Flying_Sacuers_March_1948_to_July_1952.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "Air Force documents confirm that Captain Thomas Mantell died in 1948 while chasing an unidentified object. Details remained classified until 1952, and the official explanation for his death rests on testimony the file does not verify.",
+   "story_en": "https://aliens.co.il/en/official/dow-uap-d277-flying-saucers-march-1948-to-july-1952",
+   "story_he": "https://aliens.co.il/official/dow-uap-d277-flying-saucers-march-1948-to-july-1952"
   },
   {
    "id": "FAA-UAP-D001",
@@ -9446,9 +9446,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D001-SkyWatch_Incident_Report_Atlantic_Ocean-2015.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D001-SkyWatch_Incident_Report_Atlantic_Ocean-2015.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An official FAA record documents six black, basketball-sized objects spotted by aircraft over the Atlantic on November 23, 2015. Air traffic control received similar reports for a week and a half but couldn’t identify the objects. The case was closed without an identification.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015",
+   "story_he": "https://aliens.co.il/official/faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015"
   },
   {
    "id": "FAA-UAP-D002",
@@ -9462,9 +9462,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D002-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D002-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A federal record documents reports by an F/A-18 crew and a pilot of basketball-sized objects over the Atlantic off Virginia in January 2016. The document does not identify the objects, and its summary and original text give speeds that differ by a factor of ten.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d002-skywatch-incident-report-atlantic-ocean-2016",
+   "story_he": "https://aliens.co.il/official/faa-uap-d002-skywatch-incident-report-atlantic-ocean-2016"
   },
   {
    "id": "FAA-UAP-D003",
@@ -9478,9 +9478,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D003-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D003-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An internal FAA record documents a January 21, 2016, report of a basketball-sized object over the Atlantic that was also detected on radar by the Virginia control center. The document notes that similar incidents had been recorded in the same location twice before, but does not identify the objects.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d003-skywatch-incident-report-atlantic-ocean-2016",
+   "story_he": "https://aliens.co.il/official/faa-uap-d003-skywatch-incident-report-atlantic-ocean-2016"
   },
   {
    "id": "FAA-UAP-D004",
@@ -9494,9 +9494,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D004-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D004-SkyWatch_Incident_Report_Atlantic_Ocean-2016.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An FAA document records a report from February 3, 2016, of several basketball-sized objects over the Atlantic Ocean. An area control center also detected them on radar. The document describes a recurring phenomenon in one location but does not explain what the objects were.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d004-skywatch-incident-report-atlantic-ocean-2016",
+   "story_he": "https://aliens.co.il/official/faa-uap-d004-skywatch-incident-report-atlantic-ocean-2016"
   },
   {
    "id": "FAA-UAP-D005",
@@ -9510,9 +9510,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D005-SkyWatch_Incident_Report_Atlantic_Ocean-2020.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D005-SkyWatch_Incident_Report_Atlantic_Ocean-2020.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "On June 19, 2020, a crew flying west over the Atlantic reported a silver cylinder passing about 90 meters below them. They did not attempt to evade it. An FAA record released in 2026 documents the report but does not identify the object.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d005-skywatch-incident-report-atlantic-ocean-2020",
+   "story_he": "https://aliens.co.il/official/faa-uap-d005-skywatch-incident-report-atlantic-ocean-2020"
   },
   {
    "id": "FAA-UAP-D006",
@@ -9526,9 +9526,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D006-SkyWatch_Incident_Report_Pacific_Ocean-2022.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D006-SkyWatch_Incident_Report_Pacific_Ocean-2022.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "In 2022, a flight crew reported bright lights closing in at about 20,000 feet over Washington state. After the crew requested permission to climb, the lights disappeared into a cloud. The FAA documented the report, but the record does not explain what the lights were.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d006-skywatch-incident-report-washington-2022",
+   "story_he": "https://aliens.co.il/official/faa-uap-d006-skywatch-incident-report-washington-2022"
   },
   {
    "id": "FAA-UAP-D007",
@@ -9542,9 +9542,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D007-SkyWatch_Incident_Report_Virginia-2023.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D007-SkyWatch_Incident_Report_Virginia-2023.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "In 2023, the crew of a law enforcement aircraft flying over Virginia reported an unidentified phenomenon that moved quickly and vanished in a vertical ascent. The aircraft’s camera failed during the incident, and no additional documentation is available beyond the report.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d007-skywatch-incident-report-virginia-2023",
+   "story_he": "https://aliens.co.il/official/faa-uap-d007-skywatch-incident-report-virginia-2023"
   },
   {
    "id": "FAA-UAP-D008",
@@ -9558,9 +9558,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D008-SkyWatch_Incident_Report_Vermont-2023.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D008-SkyWatch_Incident_Report_Vermont-2023.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An FAA document records an unidentified object over Vermont on February 16, 2023, moving east at an altitude of about 5,500 meters. No other aircraft reported it, and the record does not say what the object was.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d008-skywatch-incident-report-vermont-2023",
+   "story_he": "https://aliens.co.il/official/faa-uap-d008-skywatch-incident-report-vermont-2023"
   },
   {
    "id": "FAA-UAP-D009",
@@ -9574,9 +9574,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D009-SkyWatch_Incident_Report_Arizona-2023.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D009-SkyWatch_Incident_Report_Arizona-2023.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "An FAA record documents a military aircraft’s report of an unidentified aerial phenomenon over Arizona on March 8, 2023. The account of the phenomenon itself amounts to a single line, and parts of the document have been redacted.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d009-skywatch-incident-report-arizona-2023",
+   "story_he": "https://aliens.co.il/official/faa-uap-d009-skywatch-incident-report-arizona-2023"
   },
   {
    "id": "FAA-UAP-D010",
@@ -9590,9 +9590,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D010-SkyWatch_Incident_Report_California-2023.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D010-SkyWatch_Incident_Report_California-2023.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A publicly released FAA document records a military pilot’s March 20, 2023, report of an unidentified aerial phenomenon over California at about 19,000 feet, nearly the same altitude as the aircraft. The document does not identify the phenomenon and says the descriptions are subjective.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d010-skywatch-incident-report-california-2023",
+   "story_he": "https://aliens.co.il/official/faa-uap-d010-skywatch-incident-report-california-2023"
   },
   {
    "id": "FAA-UAP-D011",
@@ -9606,9 +9606,9 @@
    "redacted": true,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D011-SkyWatch_Incident_Report_Florida-2024.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D011-SkyWatch_Incident_Report_Florida-2024.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "On January 29, 2024, an aircraft reported an unidentified aerial phenomenon about 10 nautical miles south of Destin, Florida. The official record gives no altitude, direction, or description, and says the control facility didn’t detect the phenomenon on radar.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d011-skywatch-incident-report-florida-2024",
+   "story_he": "https://aliens.co.il/official/faa-uap-d011-skywatch-incident-report-florida-2024"
   },
   {
    "id": "FAA-UAP-D012",
@@ -9622,9 +9622,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D012-SkyWatch_Incident_Report_California-2024.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/FAA-UAP-D012-SkyWatch_Incident_Report_California-2024.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A plane crew in California reported a dark, football-sized object passing about 10 feet beneath the right wing at an altitude of 20,000 feet on September 17, 2024. Air traffic control radar did not detect it.",
+   "story_en": "https://aliens.co.il/en/official/faa-uap-d012-skywatch-incident-report-california-2024",
+   "story_he": "https://aliens.co.il/official/faa-uap-d012-skywatch-incident-report-california-2024"
   },
   {
    "id": "NARA-UAP-D001",
@@ -9638,9 +9638,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D001-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_UFO_Recovery_2006.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D001-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_UFO_Recovery_2006.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A 2006 email preserved at the George W. Bush Presidential Library recounts a claim that the writer’s friend saw the body of an alien near Minot, North Dakota. The email gives no name, job title, or verifiable document, and the archive says it neither confirms nor disproves the claim.",
+   "story_en": "https://aliens.co.il/en/official/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres",
+   "story_he": "https://aliens.co.il/official/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres"
   },
   {
    "id": "NARA-UAP-D002",
@@ -9654,9 +9654,9 @@
    "redacted": false,
    "source_url": "https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D002-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_a_Flying_Disk_Observation_2004.pdf",
    "archived_url": "https://web.archive.org/web/2026id_/https://www.war.gov/medialink/ufo/121126/release-09/documents/NARA-UAP-D002-George_W_Bush_Presidential_Library_Informal_Correspondence_Concerning_a_Flying_Disk_Observation_2004.pdf",
-   "summary_en": null,
-   "story_en": null,
-   "story_he": null
+   "summary_en": "A 2004 email preserved in the George W. Bush Presidential Library’s archives includes an account of a 1947 sighting in Roswell. The email shows that the story circulated, but it does not confirm the sighting.",
+   "story_en": "https://aliens.co.il/en/official/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern",
+   "story_he": "https://aliens.co.il/official/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern"
   }
  ]
 }

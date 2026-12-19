@@ -2,7 +2,7 @@
 
 Every record the US Department of War has released on [war.gov/ufo](https://www.war.gov/ufo/): documents, photographs, videos and audio about unidentified anomalous phenomena (UAP), as one table. Each record has its agency, incident date and place, release date, page count, redaction status, the official file, an archived copy, and a plain-English summary and story page from [ALIENS magazine](https://aliens.co.il/en).
 
-**Version `release-09-20261211`**: 603 records from 9 releases (8 May 2026 to 11 Dec 2026), 581 with an English summary. Built 11 Dec 2026.
+**Version `release-09-20261211-r2`**: 603 records from 9 releases (8 May 2026 to 11 Dec 2026), 603 with an English summary. Built 19 Dec 2026.
 
 Home page: https://aliens.co.il/en/open-data · Licence: CC BY 4.0 · Publisher: ALIENS magazine (aliens.co.il) · Editor: Dan Ilan
 
@@ -95,7 +95,7 @@ Search the full text of every file at https://aliens.co.il/en/official/search, o
 ## How to cite
 
 ```
-ALIENS magazine (aliens.co.il); Ilan, Dan (ed.). (2026). The US Government UFO Files (war.gov/ufo), analyzed (Version release-09-20261211) [Data set]. https://doi.org/10.5281/zenodo.23811343
+ALIENS magazine (aliens.co.il); Ilan, Dan (ed.). (2026). The US Government UFO Files (war.gov/ufo), analyzed (Version release-09-20261211-r2) [Data set]. https://doi.org/10.5281/zenodo.23811343
 ```
 
 Short credit: *Data: ALIENS magazine (aliens.co.il), CC BY 4.0. Records: US Department of War, war.gov/ufo.*
@@ -720,7 +720,7 @@ Each record's page on aliens.co.il (English where it exists, otherwise Hebrew), 
 | [DOW-UAP-D247](https://aliens.co.il/en/official/dow-uap-d247-project-blue-book-case-file-virginia-1952) | DOW-UAP-D247, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
 | [DOW-UAP-D248](https://aliens.co.il/en/official/dow-uap-d248-project-blue-book-case-file-maryland-1952) | DOW-UAP-D248, Project Blue Book Case File, Maryland, 1952 | Department of War | document |
 | [DOW-UAP-D249](https://aliens.co.il/en/official/dow-uap-d249-project-blue-book-case-file-maryland-1952) | DOW-UAP-D249, Project Blue Book Case File, Maryland, 1952 | Department of War | document |
-| DOW-UAP-D252 | DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
+| [DOW-UAP-D252](https://aliens.co.il/en/official/dow-uap-d252-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D252, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
 | [DOW-UAP-D253](https://aliens.co.il/en/official/dow-uap-d253-project-blue-book-case-file-virginia-1952) | DOW-UAP-D253, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
 | [DOW-UAP-D254](https://aliens.co.il/en/official/dow-uap-d254-project-blue-book-case-file-virginia-1952) | DOW-UAP-D254, Project Blue Book Case File, Virginia, 1952 | Department of War | document |
 | [DOW-UAP-D255](https://aliens.co.il/en/official/dow-uap-d255-project-blue-book-case-file-washington-d-c-1952) | DOW-UAP-D255, Project Blue Book Case File, Washington, D.C., 1952 | Department of War | document |
@@ -735,25 +735,25 @@ Each record's page on aliens.co.il (English where it exists, otherwise Hebrew), 
 | [DOW-UAP-D266](https://aliens.co.il/en/official/dow-uap-d266-project-blue-book-july-1952-file-folder-2-washington-d-c-1952) | DOW-UAP-D266, Project Blue Book July 1952 File, Folder 2, Washington, D.C., 1952 | Department of War | document |
 | [DOW-UAP-D267](https://aliens.co.il/en/official/dow-uap-d267-general-samford-press-conference-transcript-washington-d-c-1952) | DOW-UAP-D267, General Samford Press Conference Transcript, Washington, D.C., 1952 | Department of War | document |
 | [DOW-UAP-D268](https://aliens.co.il/en/official/dow-uap-d268-u-s-navy-aviation-hazard-report-atlantic-ocean-2013) | DOW-UAP-D268, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
-| DOW-UAP-D269 | DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
+| [DOW-UAP-D269](https://aliens.co.il/en/official/dow-uap-d269-u-s-navy-aviation-hazard-report-atlantic-ocean-2013) | DOW-UAP-D269, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
 | [DOW-UAP-D270](https://aliens.co.il/en/official/dow-uap-d270-u-s-navy-aviation-hazard-report-atlantic-ocean-2014) | DOW-UAP-D270, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
-| DOW-UAP-D271 | DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
-| DOW-UAP-D272 | DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
-| DOW-UAP-D273 | DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
-| DOW-UAP-D274 | DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019 | Department of War | document |
-| DOW-UAP-D275 | DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
-| DOW-UAP-D277 | DOW-UAP-D277- Flying Saucers March 1948 to July 1952 | Department of War | document |
-| FAA-UAP-D001 | FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015 | Federal Aviation Administration | document |
-| FAA-UAP-D002 | FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
-| FAA-UAP-D003 | FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
-| FAA-UAP-D004 | FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
-| FAA-UAP-D005 | FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020 | Federal Aviation Administration | document |
-| FAA-UAP-D006 | FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022 | Federal Aviation Administration | document |
-| FAA-UAP-D007 | FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023 | Federal Aviation Administration | document |
-| FAA-UAP-D008 | FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023 | Federal Aviation Administration | document |
-| FAA-UAP-D009 | FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023 | Federal Aviation Administration | document |
-| FAA-UAP-D010 | FAA-UAP-D010, SkyWatch Incident Report, California, 2023 | Federal Aviation Administration | document |
-| FAA-UAP-D011 | FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024 | Federal Aviation Administration | document |
-| FAA-UAP-D012 | FAA-UAP-D012, SkyWatch Incident Report, California, 2024 | Federal Aviation Administration | document |
-| NARA-UAP-D001 | NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006 | National Archives and Records Administration | document |
-| NARA-UAP-D002 | NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004 | National Archives and Records Administration | document |
+| [DOW-UAP-D271](https://aliens.co.il/en/official/dow-uap-d271-u-s-navy-aviation-hazard-report-atlantic-ocean-2013) | DOW-UAP-D271, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2013 | Department of War | document |
+| [DOW-UAP-D272](https://aliens.co.il/en/official/dow-uap-d272-u-s-navy-aviation-hazard-report-atlantic-ocean-2014) | DOW-UAP-D272, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| [DOW-UAP-D273](https://aliens.co.il/en/official/dow-uap-d273-u-s-navy-aviation-hazard-report-atlantic-ocean-2014) | DOW-UAP-D273, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| [DOW-UAP-D274](https://aliens.co.il/en/official/dow-uap-d274-u-s-navy-aviation-hazard-report-atlantic-ocean-2019) | DOW-UAP-D274, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2019 | Department of War | document |
+| [DOW-UAP-D275](https://aliens.co.il/en/official/dow-uap-d275-u-s-navy-aviation-hazard-report-atlantic-ocean-2014) | DOW-UAP-D275, U.S. Navy Aviation Hazard Report, Atlantic Ocean, 2014 | Department of War | document |
+| [DOW-UAP-D277](https://aliens.co.il/en/official/dow-uap-d277-flying-saucers-march-1948-to-july-1952) | DOW-UAP-D277- Flying Saucers March 1948 to July 1952 | Department of War | document |
+| [FAA-UAP-D001](https://aliens.co.il/en/official/faa-uap-d001-skywatch-incident-report-atlantic-ocean-2015) | FAA-UAP-D001, SkyWatch Incident Report, Atlantic Ocean, 2015 | Federal Aviation Administration | document |
+| [FAA-UAP-D002](https://aliens.co.il/en/official/faa-uap-d002-skywatch-incident-report-atlantic-ocean-2016) | FAA-UAP-D002, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| [FAA-UAP-D003](https://aliens.co.il/en/official/faa-uap-d003-skywatch-incident-report-atlantic-ocean-2016) | FAA-UAP-D003, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| [FAA-UAP-D004](https://aliens.co.il/en/official/faa-uap-d004-skywatch-incident-report-atlantic-ocean-2016) | FAA-UAP-D004, SkyWatch Incident Report, Atlantic Ocean, 2016 | Federal Aviation Administration | document |
+| [FAA-UAP-D005](https://aliens.co.il/en/official/faa-uap-d005-skywatch-incident-report-atlantic-ocean-2020) | FAA-UAP-D005, SkyWatch Incident Report, Atlantic Ocean, 2020 | Federal Aviation Administration | document |
+| [FAA-UAP-D006](https://aliens.co.il/en/official/faa-uap-d006-skywatch-incident-report-washington-2022) | FAA-UAP-D006, SkyWatch Incident Report, Washington, 2022 | Federal Aviation Administration | document |
+| [FAA-UAP-D007](https://aliens.co.il/en/official/faa-uap-d007-skywatch-incident-report-virginia-2023) | FAA-UAP-D007, SkyWatch Incident Report, Virginia, 2023 | Federal Aviation Administration | document |
+| [FAA-UAP-D008](https://aliens.co.il/en/official/faa-uap-d008-skywatch-incident-report-vermont-2023) | FAA-UAP-D008, SkyWatch Incident Report, Vermont, 2023 | Federal Aviation Administration | document |
+| [FAA-UAP-D009](https://aliens.co.il/en/official/faa-uap-d009-skywatch-incident-report-arizona-2023) | FAA-UAP-D009, SkyWatch Incident Report, Arizona, 2023 | Federal Aviation Administration | document |
+| [FAA-UAP-D010](https://aliens.co.il/en/official/faa-uap-d010-skywatch-incident-report-california-2023) | FAA-UAP-D010, SkyWatch Incident Report, California, 2023 | Federal Aviation Administration | document |
+| [FAA-UAP-D011](https://aliens.co.il/en/official/faa-uap-d011-skywatch-incident-report-florida-2024) | FAA-UAP-D011, SkyWatch Incident Report, Florida, 2024 | Federal Aviation Administration | document |
+| [FAA-UAP-D012](https://aliens.co.il/en/official/faa-uap-d012-skywatch-incident-report-california-2024) | FAA-UAP-D012, SkyWatch Incident Report, California, 2024 | Federal Aviation Administration | document |
+| [NARA-UAP-D001](https://aliens.co.il/en/official/nara-uap-d001-informal-correspondence-concerning-ufo-recovery-george-w-bush-pres) | NARA-UAP-D001, Informal Correspondence Concerning UFO Recovery, George W. Bush Presidential Library, 2006 | National Archives and Records Administration | document |
+| [NARA-UAP-D002](https://aliens.co.il/en/official/nara-uap-d002-george-w-bush-presidential-library-informal-correspondence-concern) | NARA-UAP-D002, George W. Bush Presidential Library, Informal Correspondence Concerning a Flying Disk Observation, 2004 | National Archives and Records Administration | document |
